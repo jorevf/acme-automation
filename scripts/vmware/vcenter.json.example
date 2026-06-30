@@ -1,0 +1,12 @@
+{
+   "vcenter": {
+     "theServer": "vcsa.company.com",
+     "usrname": "<username>",
+     "usrpwd": "<password>",
+     "crtbotpath": "/etc/letsencrypt/live",
+     "certHash": "...",
+     "lastUpdate": "2026-05-26",
+     "updates": 1,
+     "logFile": "/var/log/vcenter_cert_update.log"
+   }
+}

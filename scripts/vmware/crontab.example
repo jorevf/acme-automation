@@ -1,0 +1,4 @@
+# I let the system run the script a quarter past midnight every Sunday.
+# In the script I check md5 sum on last TSL certificate that was pushed to vCenter against the certificates in the live directory.
+# My tools host is a Ubuntu Linux server.
+15 0 * * SUN /usr/bin/python3 /etc/letsencrypt/script/vmware/vcenter_tls_update.py debug >> /var/log/vcenter-renew.log
